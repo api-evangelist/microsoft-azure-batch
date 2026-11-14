@@ -5,10 +5,19 @@ artifacts:
   agentic-access/microsoft-azure-batch-agentic-access.yml:
     method: generated
     evidence: declared in the artifact
+  ai-preferences/microsoft-azure-batch-ai-preferences.yml:
+    method: harvested
+    evidence: declared in the artifact
   authentication/microsoft-azure-batch-authentication.yml:
     method: searched
     evidence: declared in the artifact
   capabilities/microsoft-azure-batch-capability-edges.yml:
+    method: unknown
+    evidence: no authorship recorded
+  certification/observations-2026-11-11.jsonl:
+    method: unknown
+    evidence: no authorship recorded
+  certification/status.yml:
     method: unknown
     evidence: no authorship recorded
   changelog/microsoft-azure-batch-changelog.yml:
@@ -47,8 +56,14 @@ artifacts:
   conventions/microsoft-azure-batch-conventions.yml:
     method: searched
     evidence: declared in the artifact
+  data-license/microsoft-azure-batch-data-license.yml:
+    method: harvested
+    evidence: declared in the artifact
   data-model/microsoft-azure-batch-data-model.yml:
     method: derived
+    evidence: declared in the artifact
+  eligibility/microsoft-azure-batch-eligibility.yml:
+    method: harvested
     evidence: declared in the artifact
   errors/microsoft-azure-batch-error-codes.yml:
     method: searched
@@ -245,7 +260,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -311,6 +326,9 @@ artifacts:
   kin/score-2026-11-02T082323.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-06T143934.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   lifecycle/microsoft-azure-batch-lifecycle.yml:
     method: searched
     evidence: declared in the artifact
@@ -322,6 +340,20 @@ artifacts:
     evidence: 'derive-llms-provenance.py: generated'
   mcp/microsoft-azure-batch-mcp.yml:
     method: derived
+    evidence: declared in the artifact
+  openapi/_original/microsoft-azure-batch-batch-data-plane-Batch-stable-2026-10-01-BatchService.json:
+    method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  openapi/_original/microsoft-azure-batch-batch-data-plane-Batch-stable-2026-10-01-BatchService.json.provenance.txt:
+    method: searched
+    evidence: declared in the artifact
+  openapi/_original/microsoft-azure-batch-batch-resource-manager-Microsoft.Batch-Batch-stable-2025-06-01-openapi.json:
+    method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  ? openapi/_original/microsoft-azure-batch-batch-resource-manager-Microsoft.Batch-Batch-stable-2025-06-01-openapi.json.provenance.txt
+  : method: searched
     evidence: declared in the artifact
   openapi/_original/microsoft-azure-batch-batch-service-openapi.json:
     method: harvested
@@ -420,6 +452,9 @@ artifacts:
     evidence: declared in the artifact
   skills/microsoft-azure-batch-scale-and-schedule.md:
     method: generated
+    evidence: declared in the artifact
+  terms/microsoft-azure-batch-terms-of-service.yml:
+    method: harvested
     evidence: declared in the artifact
   vendors/microsoft-azure-batch-vendors.yml:
     method: unknown
