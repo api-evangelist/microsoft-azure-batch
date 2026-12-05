@@ -34,7 +34,7 @@ accessModel:
   - scopes
   - rate-limits
   - security
-  generated: '2026-11-20'
+  generated: '2026-12-04'
   method: derived
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/microsoft-azure-batch.png
 
@@ -301,6 +301,8 @@ apis:
   humanURL: https://learn.microsoft.com/en-us/rest/api/batchservice/
   baseURL: https://{account}.{region}.batch.azure.com
   tags:
+  - Application Package
+  tags_raw:
   - ApplicationPackage
   properties:
   - type: OpenAPI
@@ -349,6 +351,8 @@ apis:
   humanURL: https://learn.microsoft.com/en-us/rest/api/batchservice/
   baseURL: https://{account}.{region}.batch.azure.com
   tags:
+  - Batch Account
+  tags_raw:
   - BatchAccount
   properties:
   - type: OpenAPI
@@ -380,6 +384,8 @@ apis:
   humanURL: https://learn.microsoft.com/en-us/rest/api/batchservice/
   baseURL: https://{account}.{region}.batch.azure.com
   tags:
+  - Detector Responses
+  tags_raw:
   - DetectorResponses
   properties:
   - type: OpenAPI
@@ -455,6 +461,8 @@ apis:
   humanURL: https://learn.microsoft.com/en-us/rest/api/batchservice/
   baseURL: https://{account}.{region}.batch.azure.com
   tags:
+  - Network Security Perimeter
+  tags_raw:
   - NetworkSecurityPerimeter
   properties:
   - type: OpenAPI
@@ -552,6 +560,8 @@ apis:
   humanURL: https://learn.microsoft.com/en-us/rest/api/batchservice/
   baseURL: https://{account}.{region}.batch.azure.com
   tags:
+  - Private Link Resource
+  tags_raw:
   - PrivateLinkResource
   properties:
   - type: OpenAPI
@@ -571,8 +581,7 @@ apis:
 - aid: microsoft-azure-batch:microsoft-azure-batch-private-endpoint-connection-api
   name: Microsoft Azure Batch Private Endpoint Connection API
   description: >-
-    The Private Endpoint Connection API from Microsoft Azure Batch — 2 operation(s) for private endpoint
-    connection.
+    The Private Endpoint Connection API from Microsoft Azure Batch, for private endpoint connection.
   humanURL: https://learn.microsoft.com/en-us/rest/api/batchservice/
   baseURL: https://management.azure.com
   tags:
